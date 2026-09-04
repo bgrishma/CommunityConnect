@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Community Connect</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+
+    <nav class="navbar">
+
+        <div class="logo">
+            Community Connect
+        </div>
+
+        <ul class="nav-links">
+            <a href="#" id="navHome">Home</a>
+
+<a href="#" id="navReport">
+Report Issue
+</a>
+
+<a href="#" id="navTrack">
+Track Issues
+</a>
+
+<a href="#" id="navCommunity">
+Community
+</a>
+
+<a href="#" id="navAbout">
+About
+</a>
+        </ul>
+
+        <a
+href="login.html"
+class="signin-btn"
+id="signInBtn">
+
+Sign In
+
+</a>
+
+        <button onclick="changeLanguage()">
+🌐 Language
+</button>
+    </nav>
+
+    <!-- Hero Section -->
+
+    <section class="hero">
+
+```
+<div class="hero-container">
+
+    <!-- LEFT SIDE -->
+    <div class="hero-content">
+
+        <div class="hero-badge">
+            🤖 AI Powered Civic Assistance
+        </div>
+
+        <h1 id="heroTitle">
+Building Better Communities,
+Together
+</h1>
+        <p id="heroDescription">
+    Report civic issues through voice, local language conversations,
+    smart AI guidance, and real-time tracking.
+</p>
+
+        <div class="buttons">
+
+            <a href="login.html">
+                <button
+id="reportBtn"
+class="primary-btn">
+
+Report an Issue
+
+</button>
+            </a>
+
+            <button
+id="learnBtn"
+class="secondary-btn">
+
+Learn More
+
+</button>
+
+            <div class="ai-controls">
+
+    <button id="aiToggleBtn"
+    onclick="toggleAI()">
+
+        🔊 AI Assistant ON
+
+    </button>
+
+</div>
+
+        </div>
+
+        <div class="hero-features">
+
+    <span id="feature1">
+🎤 Voice Reporting
+</span>
+
+    <span id="feature2">
+🌐 Local Languages
+</span>
+    <span id="feature3">
+📍 Smart Location Detection
+</span>
+
+    <span id="feature4">
+⚡ Instant Complaint Registration
+</span>
+
+</div>
+
+    </div>
+
+    <!-- RIGHT SIDE AI PANEL -->
+    <div class="hero-ai-panel">
+
+        <div class="ai-header">
+
+            <div class="ai-status"></div>
+
+            <div>
+                <h3 id="aiTitle">
+    Civic AI Assistant
+</h3>
+
+<p id="aiReady">
+    Always Ready
+</p>
+            </div>
+
+        </div>
+
+       <div
+class="ai-message"
+id="aiMessage1">
+
+👋 Welcome to Community Connect.
+
+</div>
+
+            <div
+class="ai-message"
+id="aiMessage2">
+
+You can speak in Telugu, Hindi or English.
+
+</div>
+
+            <div
+class="ai-message"
+id="aiMessage3">
+
+Tell me your civic issue and I'll prepare the complaint for you.
+
+</div>
+
+        </div>
+
+        <div class="ai-actions">
+
+            <button id="voiceButton">
+🎤 Start Speaking
+</button>
+
+            <button id="muteButton">
+🔇 Mute
+</button>
+
+        </div>
+
+    </div>
+
+</div>
+```
+
+</section>
+
+
+    <section class="stats">
+
+    <h2>Community Impact</h2>
+
+    <div class="stats-container">
+
+        <div class="stat-card">
+            <h3>1,250+</h3>
+            <p>Total Reports</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>980+</h3>
+            <p>Resolved Issues</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>3,500+</h3>
+            <p>Active Citizens</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>120+</h3>
+            <p>Authorities Engaged</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- About Section -->
+
+<section class="about-section" id="about-section">
+
+    <div class="about-container">
+
+        <h2>About Community Connect</h2>
+
+        <p class="about-intro">
+
+            Community Connect is a citizen-centric platform designed to bridge
+            the gap between residents and local authorities. The platform
+            enables people to report civic issues, monitor progress, participate
+            in community activities, and contribute towards building sustainable,
+            inclusive, and resilient cities.
+
+        </p>
+
+        <div class="about-cards">
+
+            <div class="about-card">
+
+                <h3>🎯 Our Mission</h3>
+
+                <p>
+                    To empower citizens by providing a transparent and
+                    collaborative platform for reporting and resolving
+                    civic issues efficiently.
+                </p>
+
+            </div>
+
+            <div class="about-card">
+
+                <h3>🌍 SDG 11 Alignment</h3>
+
+                <p>
+                    Our platform supports Sustainable Development Goal 11:
+                    Sustainable Cities and Communities by encouraging
+                    citizen participation and improving urban governance.
+                </p>
+
+            </div>
+
+            <div class="about-card">
+
+                <h3>🚀 Our Vision</h3>
+
+                <p>
+                    To create smarter, cleaner, safer, and more connected
+                    communities where every citizen can contribute to
+                    positive change.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="sdg-section">
+
+    <div class="sdg-container">
+
+        <h2>Supporting SDG 11</h2>
+
+        <p class="sdg-intro">
+            Community Connect contributes to Sustainable Development Goal 11
+            by enabling citizens and authorities to collaborate for safer,
+            cleaner and more sustainable communities.
+        </p>
+
+        <div class="sdg-cards">
+
+            <div class="sdg-card">
+                <h3>🏙 Sustainable Communities</h3>
+                <p>
+                    Empowering residents to report civic issues and improve local infrastructure.
+                </p>
+            </div>
+
+            <div class="sdg-card">
+                <h3>🤝 Citizen Participation</h3>
+                <p>
+                    Encouraging active citizen involvement in community development.
+                </p>
+            </div>
+
+            <div class="sdg-card">
+                <h3>📈 Transparent Governance</h3>
+                <p>
+                    Creating accountability through complaint tracking and status updates.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="impact-section">
+
+    <div class="impact-container">
+
+        <h2>Community Impact</h2>
+
+        <p class="impact-intro">
+            Creating measurable improvements through citizen participation
+            and efficient issue resolution.
+        </p>
+
+        <div class="impact-grid">
+
+            <div class="impact-card">
+                <h3>500+</h3>
+                <p>Issues Reported</p>
+            </div>
+
+            <div class="impact-card">
+                <h3>420+</h3>
+                <p>Issues Resolved</p>
+            </div>
+
+            <div class="impact-card">
+                <h3>84%</h3>
+                <p>Resolution Rate</p>
+            </div>
+
+            <div class="impact-card">
+                <h3>1200+</h3>
+                <p>Citizens Engaged</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="timeline-section">
+
+    <div class="timeline-container">
+
+        <h2>How Community Connect Works</h2>
+
+        <p class="timeline-intro">
+            A simple and transparent workflow connecting citizens,
+            authorities and communities.
+        </p>
+
+        <div class="timeline">
+
+            <div class="timeline-step">
+                <div class="step-number">1</div>
+                <h3>Report Issue</h3>
+                <p>Citizens submit civic issues through the platform.</p>
+            </div>
+
+            <div class="timeline-step">
+                <div class="step-number">2</div>
+                <h3>Authority Review</h3>
+                <p>Relevant departments review the complaint.</p>
+            </div>
+
+            <div class="timeline-step">
+                <div class="step-number">3</div>
+                <h3>Issue Assigned</h3>
+                <p>The issue is assigned to the responsible team.</p>
+            </div>
+
+            <div class="timeline-step">
+                <div class="step-number">4</div>
+                <h3>Resolution</h3>
+                <p>The authority resolves the reported issue.</p>
+            </div>
+
+            <div class="timeline-step">
+                <div class="step-number">5</div>
+                <h3>Community Improved</h3>
+                <p>Citizens benefit from a better environment.</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<script src="script.js"></script>
+<script type="module" src="firebase-complaints.js"></script>
+
+<div id="aiAssistant">
+
+    <button id="voiceBtn">
+        🎤 Talk to AI Assistant
+    </button>
+
+    <button id="muteBtn">
+        🔇 Mute
+    </button>
+
+    <div id="assistantText">
+
+        Welcome to CommunityConnect
+
+    </div>
+
+</div>
+
+<script src="voice-assistant.js"></script>
+
+<!-- Language Selection Popup -->
+
+<div id="languagePopup" class="language-popup">
+
+    <div class="language-box">
+
+        <h2>🌐 Select Language</h2>
+
+        <p>
+            Choose your preferred language
+        </p>
+
+        <button onclick="selectLanguage('english')">
+            🇬🇧 English
+        </button>
+
+        <button onclick="selectLanguage('telugu')">
+            🇮🇳 తెలుగు
+        </button>
+
+        <button onclick="selectLanguage('hindi')">
+            🇮🇳 हिन्दी
+        </button>
+
+    </div>
+
+</div>
+
+<script src="language-assistant.js"></script>
+
+<script
+type="module"
+src="translate.js">
+</script>
+
+</body>
+
+</html>

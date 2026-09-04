@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Authority Dashboard</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="dashboard-container">
+
+<aside class="sidebar">
+
+<h2 class="sidebar-logo">
+
+🏛 Community Connect
+
+</h2>
+
+<ul class="menu">
+
+<li>
+
+<a href="#" id="dashboardMenu">
+
+🏠 Dashboard
+
+</a>
+
+</li>
+
+<li>
+
+<a href="#assignedIssues"
+id="assignedMenu">
+
+📋 Assigned Complaints
+
+</a>
+
+</li>
+
+<li>
+
+<a href="#analytics"
+id="analyticsMenu">
+
+📊 Analytics
+
+</a>
+
+</li>
+
+<li>
+
+<a href="#recommendations"
+id="recommendationMenu">
+
+🧠 AI Suggestions
+
+</a>
+
+</li>
+
+<li>
+
+<a href="#mapSection"
+id="mapMenu">
+
+🗺 Complaint Map
+
+</a>
+
+</li>
+
+<li>
+
+<a href="index.html"
+id="logoutMenu">
+
+🚪 Logout
+
+</a>
+
+</li>
+
+</ul>
+
+</aside>
+
+<main class="main-content">
+
+<!-- Welcome Banner -->
+
+<div class="welcome-banner">
+
+<h1 id="authorityTitle">
+
+👮 Welcome Officer
+
+</h1>
+
+<p id="authorityDescription">
+
+Monitor complaints, assign tasks, update complaint status and improve your city's services efficiently.
+
+</p>
+
+</div>
+
+<!-- AI SUMMARY -->
+
+<div class="reports-section">
+
+<h2 id="aiSummaryHeading">
+
+🤖 AI Daily Summary
+
+</h2>
+
+<div class="dashboard-widgets">
+
+<div class="widget-card">
+
+<h2 id="todayComplaints">
+
+0
+
+</h2>
+
+<p id="todayComplaintsText">
+
+Today's Complaints
+
+</p>
+
+</div>
+
+<div class="widget-card">
+
+<h2 id="highPriority">
+
+0
+
+</h2>
+
+<p id="highPriorityText">
+
+High Priority
+
+</p>
+
+</div>
+
+<div class="widget-card">
+
+<h2 id="emergencyComplaints">
+
+0
+
+</h2>
+
+<p id="emergencyText">
+
+Emergency
+
+</p>
+
+</div>
+
+<div class="widget-card">
+
+<h2 id="resolvedToday">
+
+0
+
+</h2>
+
+<p id="resolvedTodayText">
+
+Resolved Today
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- MAIN DASHBOARD -->
+
+<div class="dashboard-widgets">
+
+<div class="widget-card"
+
+onclick="filterComplaints('All')">
+
+<h2 id="totalComplaints">
+
+0
+
+</h2>
+
+<p id="totalComplaintsText">
+
+Total Complaints
+
+</p>
+
+</div>
+
+<div class="widget-card"
+
+onclick="filterComplaints('Pending')">
+
+<h2 id="pendingComplaints">
+
+0
+
+</h2>
+
+<p id="pendingIssuesText">
+
+Pending
+
+</p>
+
+</div>
+
+<div class="widget-card"
+
+onclick="filterComplaints('In Progress')">
+
+<h2 id="progressComplaints">
+
+0
+
+</h2>
+
+<p id="progressIssuesText">
+
+In Progress
+
+</p>
+
+</div>
+
+<div class="widget-card"
+
+onclick="filterComplaints('Resolved')">
+
+<h2 id="resolvedComplaints">
+
+0
+
+</h2>
+
+<p id="resolvedIssuesText">
+
+Resolved
+
+</p>
+
+</div>
+
+</div>
+
+<input
+
+type="text"
+
+id="searchComplaint"
+
+class="search-box"
+
+placeholder="🔍 Search Complaint ID, Issue Type or Location..."
+
+onkeyup="searchComplaints()">
+
+<!-- Assigned Complaints -->
+
+<div
+
+class="reports-section"
+
+id="assignedIssues">
+
+<h2 id="assignedHeading">
+
+📋 Assigned Complaints
+
+</h2>
+
+<div id="complaintsList">
+
+Loading complaints...
+
+</div>
+
+</div>
+
+<!-- Priority Complaints -->
+
+<div
+class="reports-section"
+id="statusUpdates">
+
+<h2 id="priorityHeading">
+
+🚨 Priority Complaints
+
+</h2>
+
+<div id="priorityIssuesList">
+
+Loading priority complaints...
+
+</div>
+
+</div>
+
+<!-- AI Recommendation -->
+
+<div
+class="reports-section"
+id="recommendations">
+
+<h2 id="recommendHeading">
+
+🧠 AI Recommendations
+
+</h2>
+
+<div class="widget-card">
+
+<h3>
+
+🤖 Smart Assistant
+
+</h3>
+
+<p id="aiRecommendationText">
+
+AI is analysing complaint patterns...
+
+Recommendations will automatically appear here based on complaint history.
+
+</p>
+
+</div>
+
+</div>
+
+<!-- Department Analytics -->
+
+<div
+class="reports-section"
+id="analytics">
+
+<h2 id="analyticsHeading">
+
+📊 Department Performance
+
+</h2>
+
+<div id="departmentPerformance">
+
+Loading analytics...
+
+</div>
+
+</div>
+
+<!-- AI Insights -->
+
+<div class="reports-section">
+
+<h2>
+
+📈 AI Insights
+
+</h2>
+
+<div class="dashboard-widgets">
+
+<div class="widget-card">
+
+<h2 id="averageResolution">
+
+0 Days
+
+</h2>
+
+<p>
+
+Average Resolution Time
+
+</p>
+
+</div>
+
+<div class="widget-card">
+
+<h2 id="activeOfficers">
+
+0
+
+</h2>
+
+<p>
+
+Active Officers
+
+</p>
+
+</div>
+
+<div class="widget-card">
+
+<h2 id="todayResolved">
+
+0
+
+</h2>
+
+<p>
+
+Resolved Today
+
+</p>
+
+</div>
+
+<div class="widget-card">
+
+<h2 id="weeklyGrowth">
+
+0%
+
+</h2>
+
+<p>
+
+Weekly Improvement
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- Complaint Map -->
+
+<div
+class="reports-section"
+id="mapSection">
+
+<h2 id="mapHeading">
+
+🗺 Complaint Locations
+
+</h2>
+
+<iframe
+
+src="https://maps.google.com/maps?q=Andhra%20Pradesh&t=&z=7&ie=UTF8&iwloc=&output=embed"
+
+width="100%"
+
+height="380"
+
+style="border:none;border-radius:15px;">
+
+</iframe>
+
+</div>
+
+<!-- Recent Activity -->
+
+<div class="reports-section">
+
+<h2 id="recentHeading">
+
+📈 Recent Activity
+
+</h2>
+
+<div id="recentActivity">
+
+Loading...
+
+</div>
+
+</div>

@@ -1,0 +1,110 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Report Issue - Community Connect</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <section class="report-section">
+        <h2 id="reportTitle">
+🏙️ Report a Civic Issue
+</h2>
+
+<form class="report-form" id="reportForm">
+
+    <div class="voice-assistant-box">
+
+    <h3>🎤 AI Voice Reporting Assistant</h3>
+
+    <p>
+        Speak your complaint in Telugu, Hindi or English.
+    </p>
+
+    <button
+    type="button"
+    id="startVoiceBtn">
+        🎙 Start Voice Report
+    </button>
+
+    <div id="voiceOutput">
+
+        Waiting for voice input...
+
+    </div>
+
+</div>
+
+    <input
+        type="text"
+        id="name"
+        placeholder="Your Name"
+        required
+    >
+
+    <select id="issueType" required>
+
+        <option value="">
+            Select Issue Type
+        </option>
+
+        <option>Pothole</option>
+        <option>Road Damage</option>
+        <option>Street Light Failure</option>
+        <option>Garbage Collection</option>
+        <option>Water Leakage</option>
+        <option>Drainage Issue</option>
+        <option>Broken Traffic Signal</option>
+        <option>Illegal Dumping</option>
+        <option>Public Toilet Maintenance</option>
+        <option>Park Maintenance</option>
+        <option>Noise Pollution</option>
+        <option>Public Safety Concern</option>
+        <option>Encroachment</option>
+        <option>Other</option>
+
+    </select>
+
+    <input
+        type="text"
+        id="otherIssue"
+        placeholder="Please specify the issue"
+        style="display:none;"
+    >
+
+    <input
+        type="text"
+        id="location"
+        placeholder="Location"
+        required
+    >
+
+    <textarea
+        id="description"
+        placeholder="Describe the issue in detail"
+        required
+    ></textarea>
+
+    <input
+        type="file"
+        id="image"
+        accept="image/*"
+    >
+
+    <button type="submit">
+        Submit Report
+    </button>
+
+    <div id="successMessage"></div>
+
+</form>
+
+<br>
+
+<a href="citizen.html" class="back-home">
+    ← Back to Dashboard
+</a>
+
+</section><script src="script.js"></script><script type="module" src="firebase-complaints.js"></script>
+<script src="voice-report.js"></script>
+</body>
+</html>

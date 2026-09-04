@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Citizen Dashboard</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="dashboard-container">
+
+<aside class="sidebar">
+
+<h2 class="sidebar-logo">
+Community Connect
+</h2>
+
+<ul class="menu">
+
+<li><a href="#" id="dashboardMenu">🏠 Dashboard</a></li>
+
+<li><a href="report.html" id="submitReportMenu">📝 Submit Report</a></li>
+
+<li><a href="track.html" id="trackReportsMenu">📍 Track Reports</a></li>
+
+<li><a href="#" id="statisticsMenu">📊 Statistics</a></li>
+
+<li><a href="settings.html" id="settingsMenu">⚙ Settings</a></li>
+
+<li><a href="profile.html" id="profileMenu">👤 My Profile</a></li>
+
+<li><a href="index.html" id="logoutMenu">🚪 Logout</a></li>
+
+</ul>
+
+</aside>
+
+<main class="main-content">
+
+<div class="welcome-banner">
+
+<h1 id="welcomeHeading">
+Welcome Back 👋
+</h1>
+
+<p id="welcomeDescription">
+Track complaints, stay updated and contribute to building a better community.
+</p>
+
+</div>
+
+<div class="dashboard-widgets">
+
+<div class="widget-card">
+
+<h2 id="totalReports">0</h2>
+
+<p id="totalReportsText">
+Total Reports
+</p>
+
+</div>
+
+<div class="widget-card">
+
+<h2 id="resolvedReports">0</h2>
+
+<p id="resolvedText">
+Resolved
+</p>
+
+</div>
+
+<div class="widget-card">
+
+<h2 id="progressReports">0</h2>
+
+<p id="progressText">
+In Progress
+</p>
+
+</div>
+
+<div class="widget-card">
+
+<h2 id="pendingReports">0</h2>
+
+<p id="pendingText">
+Pending
+</p>
+
+</div>
+
+</div>
+
+<div class="reports-section">
+
+<h2 id="analyticsHeading">
+Complaint Analytics
+</h2>
+
+<div class="dashboard-widgets">
+
+<div class="widget-card">
+
+<h2 id="resolvedPercent">0%</h2>
+
+<p id="resolvedComplaintsText">
+Resolved Complaints
+</p>
+
+</div>
+
+<div class="widget-card">
+
+<h2 id="inProgressPercent">0%</h2>
+
+<p id="progressAnalyticsText">
+In Progress
+</p>
+
+</div>
+
+<div class="widget-card">
+
+<h2 id="pendingPercent">0%</h2>
+
+<p id="pendingAnalyticsText">
+Pending
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="reports-section">
+
+<h2 id="myComplaintsHeading">
+My Complaints
+</h2>
+
+<div id="myComplaintsList">
+
+Loading complaints...
+
+</div>
+
+</div>
+
+<div class="reports-section">
+
+<h2 id="recentReportsHeading">
+Recent Reports
+</h2>
+
+<div id="recentReportsList">
+
+Loading recent reports...
+
+</div>
+
+</div>
+
+<div class="reports-section">
+
+<h2 id="notificationsHeading">
+Notifications
+</h2>
+
+<div id="notificationsList">
+
+Loading notifications...
+
+</div>
+
+</div>
+
+<div class="quick-actions">
+
+<h2 id="quickActionsHeading">
+Quick Actions
+</h2>
+
+<div class="action-buttons">
+
+<button
+onclick="window.location.href='report.html'"
+id="newReportBtn">
+
+📝 New Report
+
+</button>
+
+<button
+onclick="window.location.href='track.html'"
+id="trackBtn">
+
+📍 Track Reports
+
+</button>
+
+<button
+id="contactBtn">
+
+📞 Contact Authority
+
+</button>
+
+</div>
+
+</div>
+
+</main>
+
+</div>
+
+<script type="module" src="citizen-complaints.js"></script>
+
+<script type="module" src="citizen-analytics.js"></script>
+
+<script type="module" src="dashboard-stats.js"></script>
+
+<script type="module" src="citizen-updates.js"></script>
+
+<script type="module" src="citizen-translate.js"></script>
+
+</body>
+
+</html>

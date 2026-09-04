@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Sign In - Community Connect</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<section class="login-section">
+
+    <div class="login-card">
+
+        <h2>Welcome Back</h2>
+
+        <p>Login to Community Connect</p>
+
+        <form id="loginForm">
+
+            <input type="email"
+                   id="email"
+                   placeholder="Email Address"
+                   required>
+
+            <input type="password"
+                   id="password"
+                   placeholder="Password"
+                   required>
+
+            <select id="role" required>
+
+                <option value="">
+                    Select Role
+                </option>
+
+                <option value="citizen">
+                    Citizen
+                </option>
+
+                <option value="authority">
+                    Authority
+                </option>
+
+                <option value="admin">
+                    Admin
+                </option>
+
+            </select>
+
+            <button type="submit" class="role-btn">
+                Login
+            </button>
+
+        </form>
+
+        <br>
+
+        <p>
+            Don't have an account?
+            <a href="signup.html" class="back-home">
+                Create Account
+            </a>
+        </p>
+
+    </div>
+
+</section>
+<script type="module" src="firebase-auth.js">
+</script>
+</body>
+
+</html>

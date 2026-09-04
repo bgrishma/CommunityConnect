@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Create Account</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<section class="login-section">
+
+    <div class="login-card">
+
+        <h2>Create Account</h2>
+
+        <p>Join Community Connect</p>
+
+        <form id="signupForm">
+
+            <input type="text" id="name"
+                   placeholder="Full Name"
+                   required>
+
+            <input type="email" id="email"
+                   placeholder="Email Address"
+                   required>
+
+            <input type="password" id="password"
+                   placeholder="Password"
+                   required>
+
+            <input type="password" id="confirmPassword"
+                   placeholder="Confirm Password"
+                   required>
+            <p id="passwordError"></p>
+
+            <select id="role" required>
+
+    <option value="">
+        Select Role
+    </option>
+
+    <option value="citizen">
+        Citizen
+    </option>
+
+    <option value="authority">
+        Authority
+    </option>
+
+    <option value="admin">
+        Admin
+    </option>
+
+</select>
+
+            <button type="submit"
+                    class="role-btn">
+
+                Create Account
+
+            </button>
+
+        </form>
+
+        <br>
+
+        <p>
+            Already have an account?
+
+            <a href="login.html"
+               class="back-home">
+
+                Login
+
+            </a>
+
+        </p>
+
+    </div>
+
+</section>
+<script type="module" src="firebase-auth.js">
+</script>
+
+</body>
+
+</html>

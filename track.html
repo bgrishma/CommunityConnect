@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Track Complaint</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<section class="login-section">
+
+    <div class="login-card">
+
+        <h2>Track Your Complaint</h2>
+
+        <p>Enter your Complaint ID below</p>
+
+        <form id="trackForm">
+
+            <input
+                type="text"
+                id="complaintId"
+                placeholder="Enter Complaint ID (Example: CC1234)"
+                required>
+
+            <button
+                type="submit"
+                class="role-btn">
+
+                Track Complaint
+
+            </button>
+
+        </form>
+
+        <div id="trackResult"></div>
+
+    </div>
+
+</section>
+
+<script type="module" src="track-complaint.js"></script>
+
+</body>
+
+</html>
