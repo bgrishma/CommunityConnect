@@ -1,110 +1,132 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Report Issue - Community Connect</title>
-<link rel="stylesheet" href="style.css">
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Report Issue - Community Connect</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 </head>
+
 <body>
-    <section class="report-section">
-        <h2 id="reportTitle">
-🏙️ Report a Civic Issue
-</h2>
 
-<form class="report-form" id="reportForm">
+<section class="report-section">
 
-    <div class="voice-assistant-box">
+    <h2 id="reportTitle" data-i18n="reportTitle">
+        🏙️ Report a Civic Issue
+    </h2>
 
-    <h3>🎤 AI Voice Reporting Assistant</h3>
+    <form class="report-form" id="reportForm">
 
-    <p>
-        Speak your complaint in Telugu, Hindi or English.
-    </p>
+        <div class="voice-assistant-box">
 
-    <button
-    type="button"
-    id="startVoiceBtn">
-        🎙 Start Voice Report
-    </button>
+            <h3 data-i18n="voiceHeading">
+                🎤 AI Voice Reporting Assistant
+            </h3>
 
-    <div id="voiceOutput">
+            <p data-i18n="voiceDescription">
+                Speak your complaint in Telugu, Hindi or English.
+            </p>
 
-        Waiting for voice input...
+            <button type="button" id="startVoiceBtn" data-i18n="startVoice">
+                🎙 Start Voice Report
+            </button>
 
-    </div>
+            <div id="voiceOutput" data-i18n="voiceWaiting">
+                Waiting for voice input...
+            </div>
 
-</div>
+        </div>
 
-    <input
-        type="text"
-        id="name"
-        placeholder="Your Name"
-        required
-    >
+        <input
+            type="text"
+            id="name"
+            data-i18n-placeholder="namePlaceholder"
+            placeholder="Your Name"
+            required
+        >
 
-    <select id="issueType" required>
+        <select id="issueType" required>
 
-        <option value="">
-            Select Issue Type
-        </option>
+            <option value="" data-i18n="issueTypePlaceholder">
+                Select Issue Type
+            </option>
 
-        <option>Pothole</option>
-        <option>Road Damage</option>
-        <option>Street Light Failure</option>
-        <option>Garbage Collection</option>
-        <option>Water Leakage</option>
-        <option>Drainage Issue</option>
-        <option>Broken Traffic Signal</option>
-        <option>Illegal Dumping</option>
-        <option>Public Toilet Maintenance</option>
-        <option>Park Maintenance</option>
-        <option>Noise Pollution</option>
-        <option>Public Safety Concern</option>
-        <option>Encroachment</option>
-        <option>Other</option>
+            <option value="Pothole">Pothole</option>
+            <option value="Road Damage">Road Damage</option>
+            <option value="Street Light Failure">Street Light Failure</option>
+            <option value="Garbage Collection">Garbage Collection</option>
+            <option value="Water Leakage">Water Leakage</option>
+            <option value="Drainage Issue">Drainage Issue</option>
+            <option value="Broken Traffic Signal">Broken Traffic Signal</option>
+            <option value="Illegal Dumping">Illegal Dumping</option>
+            <option value="Public Toilet Maintenance">Public Toilet Maintenance</option>
+            <option value="Park Maintenance">Park Maintenance</option>
+            <option value="Noise Pollution">Noise Pollution</option>
+            <option value="Public Safety Concern">Public Safety Concern</option>
+            <option value="Encroachment">Encroachment</option>
+            <option value="Other">Other</option>
 
-    </select>
+        </select>
 
-    <input
-        type="text"
-        id="otherIssue"
-        placeholder="Please specify the issue"
-        style="display:none;"
-    >
+        <input
+            type="text"
+            id="otherIssue"
+            data-i18n-placeholder="otherIssuePlaceholder"
+            placeholder="Please specify the issue"
+            style="display:none;"
+        >
 
-    <input
-        type="text"
-        id="location"
-        placeholder="Location"
-        required
-    >
+        <input
+            type="text"
+            id="location"
+            data-i18n-placeholder="locationPlaceholder"
+            placeholder="Location"
+            required
+        >
 
-    <textarea
-        id="description"
-        placeholder="Describe the issue in detail"
-        required
-    ></textarea>
+        <textarea
+            id="description"
+            data-i18n-placeholder="descriptionPlaceholder"
+            placeholder="Describe the issue in detail"
+            required
+        ></textarea>
 
-    <input
-        type="file"
-        id="image"
-        accept="image/*"
-    >
+        <label for="image" data-i18n="reportImageLabel">
+            Upload an image
+        </label>
 
-    <button type="submit">
-        Submit Report
-    </button>
+        <input
+            type="file"
+            id="image"
+            accept="image/*"
+        >
 
-    <div id="successMessage"></div>
+        <button type="submit" data-i18n="submitButton">
+            Submit Report
+        </button>
 
-</form>
+        <div id="successMessage"></div>
 
-<br>
+    </form>
 
-<a href="citizen.html" class="back-home">
-    ← Back to Dashboard
-</a>
+    <br>
 
-</section><script src="script.js"></script><script type="module" src="firebase-complaints.js"></script>
-<script src="voice-report.js"></script>
+    <a href="citizen.html" class="back-home" data-i18n="backButton">
+        ← Back to Dashboard
+    </a>
+
+</section>
+
+<script type="module" src="page-translate.js"></script>
+<script src="script.js"></script>
+<script type="module" src="firebase-complaints.js"></script>
+<script type="module" src="voice-report.js"></script>
+
 </body>
 </html>

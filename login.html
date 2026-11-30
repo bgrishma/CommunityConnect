@@ -1,17 +1,16 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign In - Community Connect</title>
 
-<title>Sign In - Community Connect</title>
+    <link rel="stylesheet" href="style.css">
 
-<link rel="stylesheet" href="style.css">
-
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 </head>
 
 <body>
@@ -20,43 +19,51 @@
 
     <div class="login-card">
 
-        <h2>Welcome Back</h2>
+        <h2 data-i18n="loginTitle">Welcome Back</h2>
 
-        <p>Login to Community Connect</p>
+        <p data-i18n="loginDescription">
+            Login to Community Connect
+        </p>
 
         <form id="loginForm">
 
-            <input type="email"
-                   id="email"
-                   placeholder="Email Address"
-                   required>
+            <input
+                type="email"
+                id="email"
+                data-i18n-placeholder="emailPlaceholder"
+                placeholder="Email Address"
+                required
+            >
 
-            <input type="password"
-                   id="password"
-                   placeholder="Password"
-                   required>
+            <input
+                type="password"
+                id="password"
+                data-i18n-placeholder="passwordPlaceholder"
+                placeholder="Password"
+                required
+            >
 
             <select id="role" required>
 
-                <option value="">
+                <option value="" data-i18n="selectRole">
                     Select Role
                 </option>
 
-                <option value="citizen">
+                <option value="citizen" data-i18n="citizenRole">
                     Citizen
                 </option>
 
-                <option value="authority">
+                <option value="authority" data-i18n="authorityRole">
                     Authority
                 </option>
 
-                <option value="admin">
+                <option value="admin" data-i18n="adminRole">
                     Admin
                 </option>
 
             </select>
 
-            <button type="submit" class="role-btn">
+            <button type="submit" class="role-btn" data-i18n="loginButton">
                 Login
             </button>
 
@@ -65,8 +72,9 @@
         <br>
 
         <p>
-            Don't have an account?
-            <a href="signup.html" class="back-home">
+            <span data-i18n="noAccount">Don't have an account?</span>
+
+            <a href="signup.html" class="back-home" data-i18n="createAccount">
                 Create Account
             </a>
         </p>
@@ -74,8 +82,9 @@
     </div>
 
 </section>
-<script type="module" src="firebase-auth.js">
-</script>
-</body>
 
+<script type="module" src="page-translate.js"></script>
+<script type="module" src="firebase-auth.js"></script>
+
+</body>
 </html>

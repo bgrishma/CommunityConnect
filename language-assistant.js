@@ -1,152 +1,125 @@
-function speak(text){
 
-    if(!aiEnabled){
-    return;
-}
+function speak(text) {
+    if (!aiEnabled) return;
 
     speechSynthesis.cancel();
 
-    const speech =
-    new SpeechSynthesisUtterance(text);
-
+    const speech = new SpeechSynthesisUtterance(text);
     speech.lang = "en-US";
-
     speech.rate = 1;
-
     speech.volume = 1;
-
     speech.pitch = 1;
 
     speechSynthesis.speak(speech);
-
 }
 
-window.selectLanguage = function(language){
+let aiEnabled = true;
 
-    localStorage.setItem(
-        "communityLanguage",
-        language
-    );
+window.selectLanguage = function(language) {
 
-    document.getElementById(
-        "languagePopup"
-    ).style.display = "none";
+    // Save the selected language.
+    localStorage.setItem("communityLanguage", language);
 
+    // Immediately translate the page without reloading.
+    window.dispatchEvent(new Event("languageChanged"));
+
+    // Close the language popup.
+    const popup = document.getElementById("languagePopup");
+
+    if (popup) {
+        popup.style.display = "none";
+    }
+
+    // Stop any previous voice.
     speechSynthesis.cancel();
 
+    // Welcome the user in the selected language.
     setTimeout(() => {
 
         let speechText = "";
         let speechLang = "";
 
-        if(language === "english"){
-
+        if (language === "english") {
             speechText =
-            "Welcome to Community Connect. How can I help you today?";
+                "Welcome to Community Connect. How can I help you today?";
+            speechLang = "en-US";
 
-            speechLang =
-            "en-US";
+        } else if (language === "telugu") {
+            speechText =
+                "నమస్కారం. కమ్యూనిటీ కనెక్ట్ కి స్వాగతం. మీ సమస్యను చెప్పండి.";
+            speechLang = "te-IN";
 
+        } else if (language === "hindi") {
+            speechText =
+                "नमस्ते। कम्युनिटी कनेक्ट में आपका स्वागत है।";
+            speechLang = "hi-IN";
         }
 
-        else if(language === "telugu"){
+        if (speechText) {
+            const speech = new SpeechSynthesisUtterance(speechText);
 
-            speechText =
-            "నమస్కారం. కమ్యూనిటీ కనెక్ట్ కి స్వాగతం. మీ సమస్యను చెప్పండి.";
+            speech.lang = speechLang;
+            speech.rate = 1;
+            speech.pitch = 1;
+            speech.volume = 1;
 
-            speechLang =
-            "te-IN";
-
+            speechSynthesis.speak(speech);
         }
-
-        else if(language === "hindi"){
-
-            speechText =
-            "नमस्ते। कम्युनिटी कनेक्ट में आपका स्वागत है।";
-
-            speechLang =
-            "hi-IN";
-
-        }
-
-        const speech =
-        new SpeechSynthesisUtterance(
-            speechText
-        );
-
-        speech.lang =
-        speechLang;
-
-        speech.rate = 1;
-
-        speech.pitch = 1;
-
-        speech.volume = 1;
-
-        speechSynthesis.speak(
-            speech
-        );
 
     }, 500);
-
 };
 
-window.onload = () => {
+// Show language selection when the page opens.
+function showLanguagePopup() {
+    const popup = document.getElementById("languagePopup");
 
-    document
-    .getElementById("languagePopup")
-    .style.display = "flex";
+    if (popup) {
+        popup.style.display = "flex";
+    }
+}
 
+if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", showLanguagePopup);
+} else {
+    showLanguagePopup();
+}
+
+// Allow the user to change language again.
+window.changeLanguage = function() {
+    showLanguagePopup();
 };
 
-window.changeLanguage = function(){
-
-    document
-    .getElementById("languagePopup")
-    .style.display = "flex";
-
-};
-
-let aiEnabled = true;
-
-window.toggleAI = function(){
+// AI voice ON/OFF.
+window.toggleAI = function() {
 
     aiEnabled = !aiEnabled;
 
-    const button =
-    document.getElementById(
-        "aiToggleBtn"
-    );
+    const button = document.getElementById("aiToggleBtn");
 
-    if(aiEnabled){
+    if (aiEnabled) {
 
-        button.innerHTML =
-        "🔊 AI Assistant ON";
+        if (button) {
+            button.innerHTML = "🔊 AI Assistant ON";
+        }
 
-    }
-
-    else{
+    } else {
 
         speechSynthesis.cancel();
 
-        button.innerHTML =
-        "🔇 AI Assistant OFF";
-
+        if (button) {
+            button.innerHTML = "🔇 AI Assistant OFF";
+        }
     }
-
 };
 
-window.showVoices = function () {
+// Display available browser voices in the console.
+window.showVoices = function() {
 
     const voices = speechSynthesis.getVoices();
 
     console.log("Available Voices:");
 
     voices.forEach((voice) => {
-        console.log(
-            voice.name,
-            voice.lang
-        );
+        console.log(voice.name, voice.lang);
     });
-
 };

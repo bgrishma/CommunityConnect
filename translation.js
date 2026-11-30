@@ -149,7 +149,34 @@ resolvedToday:"Resolved Today",
 
 aiRecommendations:"AI Recommendations",
 
-complaintLocations:"Complaint Locations"
+complaintLocations:"Complaint Locations",
+
+loginTitle: "Welcome Back",
+loginDescription: "Login to Community Connect",
+emailPlaceholder: "Email Address",
+passwordPlaceholder: "Password",
+selectRole: "Select Role",
+citizenRole: "Citizen",
+authorityRole: "Authority",
+adminRole: "Admin",
+loginButton: "Login",
+noAccount: "Don't have an account?",
+createAccount: "Create Account",
+
+voiceHeading: "🎤 AI Voice Reporting Assistant",
+voiceDescription: "Speak your complaint in Telugu, Hindi or English.",
+startVoice: "🎙 Start Voice Report",
+voiceWaiting: "Waiting for voice input...",
+voiceListening: "🎤 Listening...",
+voiceUnsupported: "Voice recognition is not supported in this browser.",
+voiceNamePrompt: "Please say your name.",
+voiceLocationPrompt: "Please say the location of the issue.",
+voiceDescriptionPrompt: "Please describe your civic problem.",
+voiceComplete: "Your complaint details have been filled. Please review them before submitting.",
+voiceError: "I could not understand that. Please try again.",
+otherIssuePlaceholder: "Please specify the issue",
+issueTypePlaceholder: "Select Issue Type",
+reportImageLabel: "Upload an image",
 
 },
 
@@ -302,7 +329,34 @@ resolvedToday:"ఈరోజు పరిష్కరించినవి",
 
 aiRecommendations:"AI సూచనలు",
 
-complaintLocations:"ఫిర్యాదు ప్రాంతాలు"
+complaintLocations:"ఫిర్యాదు ప్రాంతాలు",
+
+loginTitle: "తిరిగి స్వాగతం",
+loginDescription: "కమ్యూనిటీ కనెక్ట్‌లోకి లాగిన్ అవ్వండి",
+emailPlaceholder: "ఈమెయిల్ చిరునామా",
+passwordPlaceholder: "పాస్‌వర్డ్",
+selectRole: "పాత్రను ఎంచుకోండి",
+citizenRole: "పౌరుడు",
+authorityRole: "అధికారి",
+adminRole: "అడ్మిన్",
+loginButton: "లాగిన్",
+noAccount: "ఖాతా లేదా?",
+createAccount: "ఖాతా సృష్టించండి",
+
+voiceHeading: "🎤 AI వాయిస్ ఫిర్యాదు సహాయకుడు",
+voiceDescription: "తెలుగు, హిందీ లేదా ఇంగ్లీష్‌లో మీ సమస్యను చెప్పండి.",
+startVoice: "🎙 వాయిస్ ద్వారా ఫిర్యాదు చేయండి",
+voiceWaiting: "మీ వాయిస్ కోసం వేచి ఉంది...",
+voiceListening: "🎤 వింటున్నాను...",
+voiceUnsupported: "ఈ బ్రౌజర్‌లో వాయిస్ గుర్తింపు అందుబాటులో లేదు.",
+voiceNamePrompt: "దయచేసి మీ పేరు చెప్పండి.",
+voiceLocationPrompt: "సమస్య ఉన్న ప్రదేశాన్ని చెప్పండి.",
+voiceDescriptionPrompt: "మీ సమస్యను వివరించండి.",
+voiceComplete: "మీ ఫిర్యాదు వివరాలు నమోదు చేయబడ్డాయి. సమర్పించే ముందు పరిశీలించండి.",
+voiceError: "మీ మాటలు అర్థం కాలేదు. మళ్లీ ప్రయత్నించండి.",
+otherIssuePlaceholder: "సమస్యను వివరించండి",
+issueTypePlaceholder: "సమస్య రకాన్ని ఎంచుకోండి",
+reportImageLabel: "చిత్రాన్ని అప్‌లోడ్ చేయండి",
 },
 
 hindi: {
@@ -454,7 +508,34 @@ resolvedToday:"आज समाधान",
 
 aiRecommendations:"AI सुझाव",
 
-complaintLocations:"शिकायत स्थान"
+complaintLocations:"शिकायत स्थान",
+
+loginTitle: "वापसी पर स्वागत है",
+loginDescription: "कम्युनिटी कनेक्ट में लॉगिन करें",
+emailPlaceholder: "ईमेल पता",
+passwordPlaceholder: "पासवर्ड",
+selectRole: "भूमिका चुनें",
+citizenRole: "नागरिक",
+authorityRole: "अधिकारी",
+adminRole: "एडमिन",
+loginButton: "लॉगिन",
+noAccount: "खाता नहीं है?",
+createAccount: "खाता बनाएँ",
+
+voiceHeading: "🎤 AI वॉइस शिकायत सहायक",
+voiceDescription: "हिंदी, तेलुगु या अंग्रेज़ी में अपनी समस्या बताएँ।",
+startVoice: "🎙 वॉइस शिकायत शुरू करें",
+voiceWaiting: "आपकी आवाज़ का इंतज़ार है...",
+voiceListening: "🎤 सुन रहा हूँ...",
+voiceUnsupported: "इस ब्राउज़र में वॉइस पहचान उपलब्ध नहीं है।",
+voiceNamePrompt: "कृपया अपना नाम बताइए।",
+voiceLocationPrompt: "समस्या का स्थान बताइए।",
+voiceDescriptionPrompt: "कृपया अपनी समस्या विस्तार से बताएँ।",
+voiceComplete: "आपकी शिकायत की जानकारी भर दी गई है। जमा करने से पहले जाँच लें।",
+voiceError: "आपकी बात समझ नहीं आई। कृपया फिर से कोशिश करें।",
+otherIssuePlaceholder: "समस्या का विवरण दें",
+issueTypePlaceholder: "समस्या का प्रकार चुनें",
+reportImageLabel: "एक तस्वीर अपलोड करें",
 
 }
 
